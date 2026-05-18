@@ -1,0 +1,70 @@
+ru:
+  app:
+    title: "ApartmentRating"
+
+  navigation:
+    brand: "Оцени квартиру"
+    gallery: "Галерея"
+    browse: "Поток"
+    profile: "Профиль"
+    sign_in: "Войти"
+    sign_up: "Регистрация"
+    sign_out: "Выйти"
+  
+  actions:
+    vote: "Голосовать"
+    change_vote: "Изменить оценку"
+    save: "Сохранить"
+    cancel: "Отмена"
+    edit: "Редактировать"
+    back: "Назад"
+  
+  messages:
+    vote_saved: "Оценка сохранена!"
+    profile_updated: "Профиль обновлён!"
+    all_images_viewed: "Все картинки просмотрены!"
+  
+  rating:
+    your_vote: "Ваша оценка"
+    average: "Средний рейтинг"
+    votes: "голосов"
+    out_of: "из"
+
+  forms:
+    vote_prompt: "Оценить..."
+
+  profile:
+    title: "Личный кабинет"
+    edit_title: "Редактировать профиль"
+    current_avatar: "Текущая аватарка"
+    no_avatar: "Аватарка не загружена"
+    new_avatar: "Новая аватарка"
+    avatar_hint: "PNG, JPG, GIF до 5MB"
+    email: "Email"
+  
+  pages:
+    home: "Главная"
+    gallery_title: "Галерея квартир"
+    browse_mode: "Просмотр по очереди"
+
+  browse:
+    all_viewed: "Все картинки просмотрены!"
+    back_to_gallery: "Вернуться в галерею"
+    can_change: "Можете изменить ниже"
+    vote_and_continue: "Оценить и далее →"
+
+  devise:
+    sessions:
+      signed_in: "Вход выполнен!"
+      signed_out: "Выход выполнен."
+    registrations:
+      signed_up: "Добро пожаловать! Регистрация успешна."
+      updated: "Ваш профиль обновлён."
+  
+  votes:
+    created: "Оценка сохранена!"
+    updated: "Оценка обновлена!"
+
+  languages:
+    ru: "RU"
+    en: "EN"

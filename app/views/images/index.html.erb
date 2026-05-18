@@ -1,0 +1,38 @@
+<h1 class="mb-4"><%= t('pages.gallery_title') %></h1>
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+  <% @images.each do |image| %>
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <%= link_to view_image_path(image), class: "text-decoration-none" do %>
+          <% if image.file.attached? %>
+            <%= image_tag image.file.variant(resize_to_limit: [400, 400]), class: "card-img-top" %>
+          <% end %>
+        <% end %>  
+        
+        <div class="card-body">
+        
+          <div class="mb-3">
+            <span class="badge bg-primary">⭐ <%= image.average_rating %>/5</span>
+            <span class="badge bg-secondary"><%= image.votes_count %> <%= t('rating.votes') %></span>
+          </div>
+          
+          <%= form_with model: [image, Vote.new], 
+              local: false,
+              html: { data: { vote_form: true } },
+              url: api_image_votes_path(image) do |f| %>
+            <div class="mb-2">
+              <%= f.select :value, (1..5), { prompt: t('forms.vote_prompt') }, 
+                  class: "form-select form-select-sm" %>
+            </div>
+            <%= f.submit t('actions.vote'), class: "btn btn-primary btn-sm w-100" %>
+          <% end %>
+        </div>
+      </div>
+    </div>
+  <% end %>
+</div>
+
+<div class="mt-4 text-center">
+  <%= link_to t('pages.browse_mode'), browse_path, class: "btn btn-lg btn-success" %>
+</div>

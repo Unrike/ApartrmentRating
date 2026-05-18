@@ -1,0 +1,70 @@
+en:
+
+  app:
+    title: "ApartmentRating"
+
+  navigation:
+    brand: "Rate Apartment"
+    gallery: "Gallery"
+    browse: "Browse"
+    profile: "Profile"
+    sign_in: "Sign In"
+    sign_up: "Sign Up"
+    sign_out: "Sign Out"
+  
+  actions:
+    vote: "Vote"
+    change_vote: "Change Vote"
+    save: "Save"
+    cancel: "Cancel"
+    edit: "Edit"
+    back: "Back"
+  
+  messages:
+    vote_saved: "Vote saved!"
+    profile_updated: "Profile updated!"
+    all_images_viewed: "All images viewed!"
+  
+  rating:
+    your_vote: "Your vote"
+    average: "Average rating"
+    votes: "votes"
+    out_of: "out of"
+  
+  profile:
+    title: "My Profile"
+    edit_title: "Edit Profile"
+    current_avatar: "Current avatar"
+    no_avatar: "No avatar uploaded"
+    new_avatar: "New avatar"
+    avatar_hint: "PNG, JPG, GIF up to 5MB"
+    email: "Email"
+
+  browse:
+    all_viewed: "All images viewed!"
+    back_to_gallery: "Back to gallery"
+    can_change: "You can change it below"
+    vote_and_continue: "Vote and continue →"
+  
+  pages:
+    home: "Home"
+    gallery_title: "Apartment Gallery"
+    browse_mode: "Browse Mode"
+  forms:
+    vote_prompt: "Rate..."
+
+  devise:
+    sessions:
+      signed_in: "Signed in successfully!"
+      signed_out: "Signed out successfully."
+    registrations:
+      signed_up: "Welcome! You have signed up successfully."
+      updated: "Your profile has been updated successfully."
+  
+  votes:
+    created: "Vote saved!"
+    updated: "Vote updated!"
+
+  languages:
+    ru: "RU"
+    en: "EN"
